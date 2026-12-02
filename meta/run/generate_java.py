@@ -1,6 +1,7 @@
 import copy
 import datetime
 import os
+import re
 from typing import Optional
 from functools import reduce
 
@@ -164,7 +165,7 @@ def mojang_runtime_to_java_runtime(
     if major and security:
         version_parts = [int(major), 0, int(security)]
     else:
-        version_parts = [int(part) for part in mojang_runtime.version.name.split(".")]
+        version_parts = [int(part) for part in re.split("[.-]", mojang_runtime.version.name)]
 
     while len(version_parts) < 3:
         version_parts.append(0)
