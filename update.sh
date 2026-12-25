@@ -40,9 +40,9 @@ python -m meta.run.update_forge || fail_in
 python -m meta.run.update_neoforge || fail_in
 python -m meta.run.update_fabric || fail_in
 python -m meta.run.update_quilt || fail_in
-python -m meta.run.update_liteloader || fail_in
+# python -m meta.run.update_liteloader || fail_in
 python -m meta.run.update_cleanroom || fail_in
-python -m meta.run.update_java || fail_in
+# python -m meta.run.update_java || fail_in
 python -m meta.run.update_authlib_injector || fail_in
 python -m meta.run.update_loki || fail_in
 python -m meta.run.update_ely_authlib || fail_in
